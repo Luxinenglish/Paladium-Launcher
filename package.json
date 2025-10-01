@@ -35,7 +35,7 @@
     "jquery": "^3.4.1",
     "request": "^2.88.0",
     "semver": "^6.0.0",
-    "tar-fs": "^2.0.0",
+    "tar-fs": "^2.1.4",
     "winreg": "^1.2.4"
   },
   "devDependencies": {
